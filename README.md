@@ -1,85 +1,82 @@
-# Broadcast-Engineering-Home-Lab
-Building a professional broadcast engineering home lab using Linux, VMware, networking, and streaming technologies.
 # Broadcast Engineering Home Lab
 
-## Project Goal
+## Project Overview
 
-To build a professional broadcast engineering lab using virtual machines, Linux, networking, and streaming technologies.
+This project documents my journey into Broadcast Engineering by building a live IP-based streaming infrastructure from scratch using Linux, Docker, Nginx RTMP, and OBS Studio.
 
-## Technologies Used
-
-- Ubuntu Server
-- VMware Workstation Pro
-- Nginx
-- Linux
-- Networking
-- FFmpeg
-- OBS Studio
-- Wireshark
+The objective is to gain hands-on experience with the technologies used in modern broadcast environments while documenting every stage of the build.
 
 ---
 
-# Day 1
+## Technologies
 
-## Objectives
-
-- Install Ubuntu Server
-- Configure VMware networking
-- Troubleshoot DHCP
-- Install Nginx
-- Verify network connectivity
-
-## Steps Achieved 
-- Part 1: Build Ubuntu
-. Install WMWARE Workstaton Pro
-. Install Ubuntu Server
-. Configure the VM
-. Fix the DHCP/Netplan issue
-. Get Internet Access
-. Install Nginx
-. Verify the Nginx webpage
-
-## Problems That Came up
-
-### DHCP Issue
-
-The virtual machine was not receiving an IPv4 address.
-
-###  The Solution
-
-Enabled DHCP in Netplan:
-
-```yaml
-dhcp4: true
-
-
-DAY 3 - dOCKER rtmp Streaming Server
-
-## Objectve
-Deploy a containeraised RTMP streaming server using Docker and Nginx.
-
-##The Tasks I copleted
-- Installed Docker Compose
-- Created a docker-compose.yml
-- Deployed an Nginx RTMP server in Docker
-- Verified the container was running
-- Configured OBS Studio to stream via RTMP
-- Successfully streamed from OBS to the Ubuntu Server
-
-#Tools used
-- Ubuntu Server 
+- Ubuntu Server 26.04
 - VMware Workstation Pro
 - Docker
 - Docker Compose
 - Nginx RTMP
 - OBS Studio
-- Git and GitHub
+- Git & GitHub
 
-##Skills I have learned
--dOCKER cONTAINER Deployment
-- Docker Compose
-- Port Mapping
-- RTMP streaming
-- Linux troubleshooting
-- Broadcast Streaming workflow
+---
 
+## Skills Demonstrated
+
+- Linux Administration
+- Docker Containerisation
+- Network Configuration
+- RTMP Streaming
+- Virtualisation
+- Git Version Control
+- Troubleshooting
+- Technical Documentation
+
+---
+
+## Project Architecture
+
+```text
+OBS Studio
+      │
+      │ RTMP
+      ▼
+Ubuntu Server
+      │
+Docker
+      │
+Nginx RTMP
+      │
+Live Stream
+```
+
+---
+
+## Project Progress
+
+  Ubuntu Server Installation | ✅ |
+ Network Configuration | ✅ |
+ Docker Installation | ✅ |
+ RTMP Streaming Server | ✅ |
+ OBS Integration | ✅ |
+ Browser Playback (HLS) | ⏳ |
+ Monitoring 
+
+---
+
+## Documentation
+
+- Day 1 – Ubuntu Installation
+- Day 2 – Docker Deployment
+- Day 3 – RTMP Streaming Server
+
+---
+
+## Future Improvements
+
+- HLS streaming
+- FFmpeg transcoding
+- Grafana monitoring
+- Prometheus metrics
+- Reverse Proxy
+- SSL/TLS
+- Multi-bitrate streaming
